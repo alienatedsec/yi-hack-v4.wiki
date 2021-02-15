@@ -1,4 +1,5 @@
 # Info
+# It is still to be updated !!! - there are many areas which didn't go as planned so please be patient before following the below steps.
 Information to collaborate on the project when creating the firmware.
 
 ## Needed packages to build this project
