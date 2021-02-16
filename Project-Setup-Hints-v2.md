@@ -4,7 +4,7 @@ Information to collaborate on the project when creating the firmware.
 
 ## Needed packages to build this project
 
-### Ubuntu 18.04 LTS 64Bit
+### Ubuntu 18.04 LTS 64Bit / Debian 9
 
 Local Build
 ```
@@ -29,7 +29,7 @@ pip3 install 'ninja=1.9.0'
 * meson => Build System
 * ninja => Small build system with a focus on speed
 
-If meson is not usable on console, attach this to your bashrc, because the installed app can't be found. Make this sure for root user because root is used for build.
+If meson is not usable on the console, attach this to your bashrc, because the installed app can't be found. Make this sure for root user because the root is used for the build.
 ```
 export PATH="~/.local/bin/:$PATH"
 ```
@@ -37,12 +37,16 @@ export PATH="~/.local/bin/:$PATH"
 **Helpful**
 
 Check the yui-compressor link to right java version.
+
+Install this version whenever possible
+`https://github.com/roleoroleo/yi-hack-MStar/files/5989101/yui-compressor_2.4.8-2_all.deb.gz`
+
 The java wrapper on the yui-compressor bin can be strange on the path building, remove it when not needed.
 If this is not corrected the css and js is missing on the camera frontend
 
 ## Hi Camera SDK & Drivers Dependencies
 ```
-sudo apt install lib32z1 lib32stdc++6-4.8-dbg u-boot-tools zlib1g-dev libncurses5-dev libncursesw5-dev uuid-dev flex bison byacc make m4 openssl zlib libcrypto
+sudo apt install lib32z1 lib32stdc++6-6-dbg u-boot-tools zlib1g-dev libncurses5-dev libncursesw5-dev uuid-dev flex bison byacc make m4 openssl zlib libcrypto
 ```
 
 ## Install Tutorials for Hi SDK Setup
@@ -60,10 +64,11 @@ Hints for creating home and root files for the specific cameras.
 
 Clone the project to your dev environment
 ```
-git clone git@github.com:TheCrypt0/yi-hack-v4.git
+git clone https://github.com/alienatedsec/yi-hack-v4.git
+
 ```
 
-Add stock firmware that are needed and place them on folder stock_firmware
+Add stock firmware that is needed and place them on folder stock_firmware
 
 * yi_cloud_dome_1080p -> home_y19 and rootfs_y19
 
@@ -121,7 +126,7 @@ Now on the out folder at root level you can find the packaged firmwares
 ## Flash camera
 You must use a mirco sd card and place the images on the card and put it on the camera.
 After 30sec of yellow flashing the new firmware is placed.
-You can remove the images then from the sd card and also the sd card from the camera if not used to save videos or place addtional libs and scripts.
+You can remove the images then from the sd card and also the sd card from the camera if not used to save videos or place additional libs and scripts.
 
 Please ensure the following:
 * (1) you have yi camera
