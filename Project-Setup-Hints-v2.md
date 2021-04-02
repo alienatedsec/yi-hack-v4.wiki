@@ -1,5 +1,5 @@
-# Info
-# It is still to be updated !!! - there are many areas which didn't go as planned so please be patient before following the below steps.
+# Info - Updated on 02 April 2021
+# It is still to be updated !!! - there are many areas that didn't go as planned so please be patient before following the below steps.
 Information to collaborate on the project when creating the firmware.
 
 ## Needed packages to build this project
@@ -8,7 +8,8 @@ Information to collaborate on the project when creating the firmware.
 
 Local Build
 ```
-sudo apt install build-essential autoconf p7zip p7zip-full p7zip-rar libxml2-utils yui-compressor mtd-utils upx-ucl pkg-config python3 python3-pip
+sudo apt install build-essential autoconf p7zip p7zip-full p7zip-rar libxml2-utils yui-compressor mtd-utils upx-ucl pkg-config python3 python3-pip valgrind
+
 ```
 Details about usage
 * upx => Ultimate Packer for eXecutables 
@@ -19,6 +20,7 @@ Details about usage
 * mtd-utils => Memory Technology Device Utilities
 * pkg-config => Get standard api metadata of software
 * python => Needed for meson and ninja
+* valgrind => Needed for jq-1.6 submodule (SD Hack branch)
 
 Load the specific version of meson over Python3 PIP
 ```
