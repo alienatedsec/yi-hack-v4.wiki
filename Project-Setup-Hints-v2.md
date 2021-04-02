@@ -62,9 +62,9 @@ On 64Bit OS only the additional 32 Libs are not needed.
 ## Setup
 Hints for creating home and root files for the specific cameras.
 
-Clone the project to your dev environment
+Clone the project to your dev environment - it will include all submodules
 ```
-git clone https://github.com/alienatedsec/yi-hack-v4.git
+git clone https://github.com/alienatedsec/yi-hack-v4.git --recursive
 
 ```
 
